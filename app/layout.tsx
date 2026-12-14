@@ -140,7 +140,7 @@ export default function RootLayout({
       )}
     >
       <body className="min-h-full flex flex-col">
-        <DeferredAnalytics gtmId="GTM-5WZRCTX9" gaId="G-68881RSH4R" />
+        <DeferredAnalytics gtmId="GTM-5WZRCTX9" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
