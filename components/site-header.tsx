@@ -10,7 +10,7 @@ import { Button } from "@/components/ui/button";
 import { contactInfo } from "@/lib/site-data";
 
 const NAV_LINKS = [
-  { label: "How it work", href: "/#how-it-works" },
+  { label: "How it works", href: "/#how-it-works" },
   { label: "Benefits", href: "/#benefits" },
   { label: "Pricing", href: "/#pricing" },
   { label: "FAQ", href: "/faq/" },
